@@ -1,19 +1,19 @@
 class Castor < Formula
-  desc "Stream any video from your Mac to Apple TV, Chromecast and Smart TVs"
+  desc "Stream any video from your Mac to Apple TV and Chromecast"
   homepage "https://github.com/shellbear/castor"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   depends_on macos: :sonoma
 
   on_arm do
-    url "https://github.com/shellbear/castor/releases/download/v0.2.0/castor-v0.2.0-arm64.tar.gz"
-    sha256 "68d325c1bd4f173e94078a227b2b5855e24ca385a8d92ef25191e893a2b0908b"
+    url "https://github.com/shellbear/castor/releases/download/v0.2.1/castor-v0.2.1-arm64.tar.gz"
+    sha256 "2dcd9e826634f16e55407dedc52a22aadc2c3fe9f52420dd8f47ada0e9622944"
   end
 
   on_intel do
-    url "https://github.com/shellbear/castor/releases/download/v0.2.0/castor-v0.2.0-x86_64.tar.gz"
-    sha256 "896cae1a225dc5bd9cfedb1258a8d37c2ec323155f43027aec8894c04b8eb0b6"
+    url "https://github.com/shellbear/castor/releases/download/v0.2.1/castor-v0.2.1-x86_64.tar.gz"
+    sha256 "f65e2b64f8120d58fefa5d20e5595813b48c9b44fe8a2140aeed115f688d337a"
   end
 
   def install
